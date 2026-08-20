@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Proyecto JavaScript</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Proyecto JavaScript</h1>
+        <p>Formularios, filtros y consumo de API</p>
+    </header>
+
+    <main>
+
+        <!-- ========================= -->
+        <!-- FORMULARIO -->
+        <!-- ========================= -->
+
+        <section class="seccion">
+
+            <h2>📝 Crear cuenta</h2>
+
+            <form id="formulario">
+
+                <div class="campo">
+                    <label for="nombre">Nombre completo</label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Ingresa tu nombre"
+                    >
+
+                    <span id="errorNombre" class="error"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        placeholder="ejemplo@correo.com"
+                    >
+
+                    <span id="errorCorreo" class="error"></span>
+                </div>
+
+                <div class="campo">
+
+                    <label for="clave">Contraseña</label>
+
+                    <input
+                        type="password"
+                        id="clave"
+                        placeholder="Ingresa tu contraseña"
+                    >
+
+                    <div class="barra">
+                        <div id="nivelClave"></div>
+                    </div>
+
+                    <span id="textoClave"></span>
+
+                    <span id="errorClave" class="error"></span>
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="confirmarClave">
+                        Confirmar contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmarClave"
+                        placeholder="Repite tu contraseña"
+                    >
+
+                    <span id="errorConfirmar" class="error"></span>
+
+                </div>
+
+                <div class="terminos">
+
+                    <input
+                        type="checkbox"
+                        id="terminos"
+                    >
+
+                    <label for="terminos">
+                        Acepto los términos y condiciones
+                    </label>
+
+                </div>
+
+                <span id="errorTerminos" class="error"></span>
+
+                <button type="submit">
+                    Registrarme
+                </button>
+
+                <p id="mensajeExito" class="exito"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- FILTRO DE PRODUCTOS -->
+        <!-- ========================= -->
+
+        <section class="seccion">
+
+            <h2>🛍️ Buscar productos</h2>
+
+            <input
+                type="text"
+                id="buscador"
+                placeholder="Buscar un producto..."
+            >
+
+            <select id="categoria">
+
+                <option value="todos">
+                    Todas las categorías
+                </option>
+
+                <option value="ropa">
+                    Ropa
+                </option>
+
+                <option value="tecnologia">
+                    Tecnología
+                </option>
+
+                <option value="accesorios">
+                    Accesorios
+                </option>
+
+            </select>
+
+            <p id="cantidad"></p>
+
+            <div
+                id="productos"
+                class="productos"
+            ></div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- API -->
+        <!-- ========================= -->
+
+        <section class="seccion">
+
+            <h2>🌐 Usuarios de una API</h2>
+
+            <button id="btnCargar">
+                Cargar usuarios
+            </button>
+
+            <!-- LOADER -->
+
+            <div
+                id="loader"
+                class="loader-contenedor oculto"
+            >
+
+                <div class="loader"></div>
+
+                <p>
+                    Cargando usuarios...
+                </p>
+
+            </div>
+
+            <!-- MENSAJE DE ERROR -->
+
+            <div
+                id="mensajeError"
+                class="error-api oculto"
+            ></div>
+
+            <!-- USUARIOS -->
+
+            <div
+                id="usuarios"
+                class="usuarios"
+            ></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Proyecto realizado con HTML, CSS y JavaScript
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

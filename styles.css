@@ -1,0 +1,412 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+    color: #222;
+}
+
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header {
+    background: #6c63ff;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+
+/* ========================= */
+/* CONTENEDOR */
+/* ========================= */
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.seccion {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.seccion h2 {
+    margin-bottom: 20px;
+}
+
+
+/* ========================= */
+/* FORMULARIO */
+/* ========================= */
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.campo input {
+    width: 100%;
+    padding: 12px;
+
+    border: 2px solid #ddd;
+    border-radius: 8px;
+
+    outline: none;
+}
+
+.campo input:focus {
+    border-color: #6c63ff;
+}
+
+.error {
+    display: block;
+
+    color: #e63946;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+.terminos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 5px;
+}
+
+.terminos label {
+    font-weight: normal;
+}
+
+
+/* ========================= */
+/* CONTRASEÑA */
+/* ========================= */
+
+.barra {
+    width: 100%;
+    height: 7px;
+
+    background: #ddd;
+
+    border-radius: 5px;
+
+    margin-top: 8px;
+
+    overflow: hidden;
+}
+
+#nivelClave {
+    width: 0%;
+    height: 100%;
+
+    transition: 0.3s;
+}
+
+#textoClave {
+    display: block;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+
+/* ========================= */
+/* BOTONES */
+/* ========================= */
+
+button {
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #6c63ff;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #5148d8;
+}
+
+button:disabled {
+    background: #aaa;
+
+    cursor: not-allowed;
+}
+
+.exito {
+    text-align: center;
+
+    color: green;
+
+    font-weight: bold;
+
+    margin-top: 15px;
+}
+
+
+/* ========================= */
+/* BUSCADOR */
+/* ========================= */
+
+#buscador,
+#categoria {
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+#buscador:focus,
+#categoria:focus {
+    outline: none;
+
+    border-color: #6c63ff;
+}
+
+#cantidad {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+
+/* ========================= */
+/* PRODUCTOS */
+/* ========================= */
+
+.productos {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(200px, 1fr)
+        );
+
+    gap: 20px;
+}
+
+.producto {
+    background: #f9f9f9;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ddd;
+}
+
+.producto h3 {
+    margin-bottom: 10px;
+}
+
+.producto p {
+    margin: 7px 0;
+}
+
+.precio {
+    font-weight: bold;
+
+    font-size: 18px;
+}
+
+.categoria-producto {
+    color: #666;
+}
+
+.sin-resultados {
+    text-align: center;
+
+    grid-column: 1 / -1;
+
+    padding: 20px;
+}
+
+
+/* ========================= */
+/* API */
+/* ========================= */
+
+.usuarios {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(250px, 1fr)
+        );
+
+    gap: 20px;
+
+    margin-top: 20px;
+}
+
+.usuario {
+    background: #f9f9f9;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ddd;
+
+    animation: aparecer 0.4s ease;
+}
+
+.usuario h3 {
+    margin-bottom: 12px;
+}
+
+.usuario p {
+    margin: 7px 0;
+
+    color: #555;
+}
+
+
+/* ========================= */
+/* LOADER */
+/* ========================= */
+
+.loader-contenedor {
+    text-align: center;
+
+    margin: 25px;
+}
+
+.loader {
+    width: 45px;
+    height: 45px;
+
+    margin: auto;
+
+    border: 5px solid #ddd;
+
+    border-top: 5px solid #6c63ff;
+
+    border-radius: 50%;
+
+    animation:
+        girar 1s linear infinite;
+}
+
+@keyframes girar {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* ========================= */
+/* OCULTAR */
+/* ========================= */
+
+.oculto {
+    display: none;
+}
+
+
+/* ========================= */
+/* ERROR API */
+/* ========================= */
+
+.error-api {
+    margin: 20px auto;
+
+    padding: 15px;
+
+    text-align: center;
+
+    background: #ffdede;
+
+    color: #b00020;
+
+    border-radius: 8px;
+}
+
+
+/* ========================= */
+/* ANIMACIÓN */
+/* ========================= */
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer {
+    text-align: center;
+
+    background: #222;
+
+    color: white;
+
+    padding: 20px;
+
+    margin-top: 30px;
+}
